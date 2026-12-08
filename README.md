@@ -62,6 +62,25 @@ I enjoy solving practical problems, building user-friendly solutions, and contin
 
 ## 🚀 Featured Projects
 
+### 🚗 CholoShare — Smart Ride-Pooling Platform
+
+A location-based ride-pooling platform that connects passengers and drivers for shared journeys.
+
+**Tech Stack:** Python · Django REST Framework · React.js · PostgreSQL · JWT · Docker Compose · OpenStreetMap · Nominatim · OSRM
+
+**Key Features**
+- 👥 Role-based workflows for Passengers, Drivers, and Admins.
+- 🚘 Ride requests and driver availability management.
+- 📍 Location autocomplete and interactive map-based location selection.
+- 🗺️ Route visualization with distance and ETA estimation.
+- 🔐 Secure REST APIs with JWT authentication.
+
+**Project Status:** Development Completed (Core Features)
+
+🔗 **[View Repository](https://github.com/nahinsha/CholoShare)**
+
+---
+
 ### 🏠 BasaChai — Rental House-Hunting Platform
 
 **Python · Django REST Framework · React.js · PostgreSQL · JWT**
